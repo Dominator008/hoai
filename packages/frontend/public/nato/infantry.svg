@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 375" aria-hidden="true">
+  <g style="stroke:#000;stroke-width:10;stroke-linecap:butt;fill:none">
+    <path d="M595 370 5 5"/>
+    <path d="M595 5 5 370"/>
+  </g>
+  <path
+    d="M5 5H595V370H5Z"
+    style="fill:none;stroke:#000;stroke-width:10;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4"
+  />
+</svg>

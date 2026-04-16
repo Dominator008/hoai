@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 375" aria-hidden="true">
+  <path
+    d="M5 5H595V370H5Z"
+    style="fill:none;stroke:#000;stroke-width:10;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4"
+  />
+  <path
+    d="M300 72v145M252 149h96M270 217c0 19.2 13.4 36.5 30 49 16.6-12.5 30-29.8 30-49m-30 49v36m-54-48c11 20 31.4 34 54 34s43-14 54-34"
+    style="fill:none;stroke:#000;stroke-width:14;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4"
+  />
+</svg>
